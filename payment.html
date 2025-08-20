@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membership Payment - Fitness Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #28a745;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .plan-details {
+      background: #e9f7ef;
+      padding: 15px;
+      border-left: 5px solid #28a745;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #28a745;
+      color: white;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #218838;
+    }
+  </style>
+</head>
+<body>
+
+<header>Complete Your Payment</header>
+
+<div class="container">
+  <h2>Payment Form</h2>
+
+  <!-- Plan Info (You can fill dynamically later) -->
+  <div class="plan-details">
+    <strong>Selected Plan:</strong> Premium Membership <br>
+    <strong>Price:</strong> $80 / month
+  </div>
+
+  <form>
+    <div class="form-group">
+      <label for="name">Cardholder Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="card">Card Number</label>
+      <input type="text" id="card" name="card" maxlength="16" required>
+    </div>
+
+    <div class="form-group">
+      <label for="expiry">Expiry Date</label>
+      <input type="month" id="expiry" name="expiry" required>
+    </div>
+
+    <div class="form-group">
+      <label for="cvv">CVV</label>
+      <input type="password" id="cvv" name="cvv" maxlength="4" required>
+    </div>
+
+    <button type="submit">Pay Now</button>
+  </form>
+</div>
+
+</body>
+</html>
